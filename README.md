@@ -1,7 +1,5 @@
 # Personal-Expense-Tracker
 A Python Console Application To Track Daily Expenses
-# Personal Expense Tracker
-
 ## About the Project
 
 This is a simple Python project that I created to practice basic programming concepts. It helps users record their daily expenses and calculate the total amount spent.
